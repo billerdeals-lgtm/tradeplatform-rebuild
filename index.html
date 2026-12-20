@@ -208,15 +208,16 @@
   .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
   .stat {
     position: relative; display: flex; flex-direction: column; align-items: flex-start;
-    padding: 16px 18px; text-align: left;
+    padding: 16px 56px 16px 18px; text-align: left;
     background: #fff; border: 1px solid var(--border); border-radius: 12px;
     cursor: pointer; box-shadow: var(--shadow-xs);
     transition: border-color .15s, box-shadow .15s;
   }
   .stat:hover { border-color: var(--border-strong); box-shadow: 0 8px 24px -18px rgba(9, 9, 11, .35); }
-  .stat-ico {
+  .stat .stat-ico {
+    position: absolute; top: 16px; right: 16px;
     width: 32px; height: 32px; border-radius: 8px;
-    display: grid; place-items: center; margin-bottom: 10px;
+    display: grid; place-items: center; margin: 0;
     background: var(--brand-50); color: var(--brand-700);
   }
   .stat-ico svg { width: 16px; height: 16px; }
@@ -367,9 +368,9 @@
     .hero-actions { margin-left: 0; width: 100%; }
     .hero-actions > * { flex: 1 1 auto; justify-content: center; }
     .grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
-    .stat { padding: 14px; }
+    .stat { padding: 14px 48px 14px 14px; }
     .stat b { font-size: 22px; }
-    .stat-ico { width: 28px; height: 28px; margin-bottom: 8px; }
+    .stat .stat-ico { top: 14px; right: 14px; width: 28px; height: 28px; }
     .dash { grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
     .home-cols { gap: 12px; }
     .side-col { grid-template-columns: 1fr; }
